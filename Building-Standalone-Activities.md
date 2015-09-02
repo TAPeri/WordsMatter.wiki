@@ -1,0 +1,2 @@
+First set up a server connection for the activity (ActivityServerCommunication).
+Then set up the parameters for the activity through setActivityParameters() and call the load() method to fetch the activity content. Once the content has been fetched (Loading().status() == RoutineStatus.READY) call the handleImmediateActivityStart method of progress script. This method creates the necessary data for the game to be launched correctly and stores it in the persistent object, and initiates the loading of the next scene.
